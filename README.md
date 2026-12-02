@@ -35,12 +35,28 @@ The application transitions from a local terminal/JVM runtime to an HTTP request
 ---
 
 ### Migration Series Roadmap
-* **Part 1:** [JDBC APP](https://github.com) (Console / JDBC)
-* **Part 2:** [Servlet APP](https://github.com) (Java Servlets)
-* **Part 3:** [JSP APP](https://github.com) (JavaServer Pages)
-* **Part 4:** [Hibernate APP](https://github.com) (Hibernate ORM)
-* **Part 5:** [Spring XML Configuration APP](https://github.com) (Spring IoC XML)
-* **Part 6:** [Spring Annotation Configuration APP](https://github.com) (Spring Annotations)
-* **Part 7:** [Spring MVC APP](https://github.com) (Spring MVC)
-* **Part 8:** [Spring Boot Security with OAuth 2.0 APP](https://github.com) (Spring Boot 3 / OAuth 2.0)
+* **Part 1:** [JDBC APP](https://github.com/mahdi-aouchiche/Java-App-Migration-1_JDBC-APP) (Console / JDBC)
+* **Part 2:** [Servlet APP](https://github.com/mahdi-aouchiche/Java-App-Migration-2_Servlet-APP) (Java Servlets)
+* **Part 3:** [JSP APP](https://github.com/mahdi-aouchiche/Java-App-Migration-3_JSP-APP) (JavaServer Pages)
+* **Part 4:** [Hibernate APP](https://github.com/mahdi-aouchiche/Java-App-Migration-4_HIBERNATE-APP) (Hibernate ORM)
+* **Part 5:** [Spring XML Configuration APP](https://github.com/mahdi-aouchiche/Java-App-Migration-5_Spring-XML-Configuration-APP) (Spring IoC XML)
+* **Part 6:** [Spring Annotation Configuration APP](https://github.com/mahdi-aouchiche/Java-App-Migration-6_Spring-Annotation-Configuration-APP) (Spring Annotations)
+* **Part 7:** [Spring MVC APP](https://github.com/mahdi-aouchiche/Java-App-Migration-7_Spring-MVC-APP) (Spring MVC)
+* **Part 8:** [Spring Boot Security with OAuth 2.0 APP](https://github.com/mahdi-aouchiche/Java-App-Migration-8_Spring-Boot-Security-with-OAuth-2.0) (Spring Boot 3 / OAuth 2.0)
 
+---
+
+### Java App Migration Series (Complete Roadmap)
+
+Follow the step-by-step evolution of this Employee Management System from a standalone console application to a modern, OAuth 2.0-secured Spring Boot application:
+
+| Part | Repository | Core Architecture & Tech Stack |
+|:---|:---|:---|
+| **Part 1** | [JDBC APP](https://github.com/mahdi-aouchiche/Java-App-Migration-1_JDBC-APP) | Console application using Core Java, raw JDBC, SQL, and MySQL. |
+| **Part 2** | **[Servlet APP](https://github.com/mahdi-aouchiche/Java-App-Migration-2_Servlet-APP)** | **Web application introducing a browser UI with Java Servlets and JDBC.** |
+| **Part 3** | [JSP APP](https://github.com/mahdi-aouchiche/Java-App-Migration-3_JSP-APP) | Separating presentation views from Servlet controllers using JavaServer Pages (JSP). |
+| **Part 4** | [Hibernate APP](https://github.com/mahdi-aouchiche/Java-App-Migration-4_HIBERNATE-APP) | Replacing raw SQL with Hibernate ORM, HQL, many-to-many mapping, and 2nd-level caching. |
+| **Part 5** | [Spring XML Configuration APP](https://github.com/mahdi-aouchiche/Java-App-Migration-5_Spring-XML-Configuration-APP) | Introducing Spring IoC and Dependency Injection via XML configuration (`applicationContext.xml`). |
+| **Part 6** | [Spring Annotation Configuration APP](https://github.com/mahdi-aouchiche/Java-App-Migration-6_Spring-Annotation-Configuration-APP) | Migrating Spring IoC from XML to Java annotations (`@Configuration`, `@Bean`, `@Service`, `@Repository`). |
+| **Part 7** | [Spring MVC APP](https://github.com/mahdi-aouchiche/Java-App-Migration-7_Spring-MVC-APP) | Refactoring Servlets into `@Controller` classes with `DispatcherServlet`, JSTL, and Expression Language (EL). |
+| **Part 8** | [Spring Boot Security with OAuth 2.0 APP](https://github.com/mahdi-aouchiche/Java-App-Migration-8_Spring-Boot-Security-with-OAuth-2.0) | Migrating to Spring Boot 3 with embedded Tomcat, JPA `EntityManager`, and Spring Security OAuth 2.0 (GitHub, Facebook, Google). |
