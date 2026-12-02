@@ -26,7 +26,7 @@ The application transitions from a local terminal/JVM runtime to an HTTP request
 ### Setup Instructions
 1. Clone the repository:
    ```bash
-   git clone https://github.com.git
+   git clone https://github.com/mahdi-aouchiche/Java-App-Migration-2_Servlet-APP.git
    ```
 2. Configure your MySQL database (`3306`) using the provided schema script.
 3. Deploy the Maven project as a `.war` on **Apache Tomcat**.
